@@ -1,0 +1,33 @@
+{
+  "name": "openclaw-droprouter",
+  "version": "1.0.0",
+  "description": "DropRouter model provider for OpenClaw",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://droprouter.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JaredStivala/openclaw-droprouter.git"
+  },
+  "files": [
+    "index.js",
+    "openclaw.plugin.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "openclaw": ">=2026.12.21"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.12.21"
+    },
+    "build": {
+      "openclawVersion": "2026.12.21",
+      "pluginSdkVersion": "2026.12.21"
+    }
+  }
+}

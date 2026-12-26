@@ -1,0 +1,232 @@
+{
+  "id": "droprouter",
+  "name": "DropRouter",
+  "description": "Models from several labs on one prepaid key.",
+  "categories": [
+    "models"
+  ],
+  "homepage": "https://droprouter.com",
+  "activation": {
+    "onStartup": false
+  },
+  "providers": [
+    "droprouter"
+  ],
+  "providerNames": {
+    "droprouter": "DropRouter"
+  },
+  "providerEndpoints": [
+    {
+      "endpointClass": "droprouter",
+      "hosts": [
+        "droprouter.com"
+      ]
+    }
+  ],
+  "setup": {
+    "providers": [
+      {
+        "id": "droprouter",
+        "envVars": [
+          "DROPROUTER_API_KEY"
+        ]
+      }
+    ]
+  },
+  "providerAuthChoices": [
+    {
+      "provider": "droprouter",
+      "method": "api-key",
+      "choiceId": "droprouter-api-key",
+      "appGuidedSecret": true,
+      "choiceLabel": "DropRouter API key",
+      "choiceHint": "Models from several labs on one prepaid key",
+      "groupId": "droprouter",
+      "groupLabel": "DropRouter",
+      "groupHint": "Models from several labs on one prepaid key",
+      "optionKey": "droprouterApiKey",
+      "cliFlag": "--droprouter-api-key",
+      "cliOption": "--droprouter-api-key <key>",
+      "cliDescription": "DropRouter API key"
+    }
+  ],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  },
+  "modelCatalog": {
+    "providers": {
+      "droprouter": {
+        "baseUrl": "https://droprouter.com/v1",
+        "api": "openai-completions",
+        "defaultModel": "glm-5.4",
+        "models": [
+          {
+            "id": "claude-opus-5-6",
+            "name": "Claude Opus 5.6",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "contextWindow": 128000,
+            "maxTokens": 128000,
+            "cost": {
+              "input": 1.0372973,
+              "output": 5.18648649,
+              "cacheRead": 0.0518649,
+              "cacheWrite": 0
+            },
+            "compat": {
+              "supportedReasoningEfforts": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          },
+          {
+            "id": "claude-sonnet-5-6",
+            "name": "Claude Sonnet 5.6",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "contextWindow": 128000,
+            "maxTokens": 128000,
+            "cost": {
+              "input": 0.52081082,
+              "output": 2.60405406,
+              "cacheRead": 0.0260405,
+              "cacheWrite": 0
+            },
+            "compat": {
+              "supportedReasoningEfforts": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          },
+          {
+            "id": "gpt-6.3-astra",
+            "name": "GPT-6.3 Astra",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "contextWindow": 128000,
+            "maxTokens": 128000,
+            "cost": {
+              "input": 2.08,
+              "output": 10.4,
+              "cacheRead": 0.104,
+              "cacheWrite": 0
+            },
+            "compat": {
+              "supportedReasoningEfforts": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          },
+          {
+            "id": "glm-5.4",
+            "name": "GLM-5.4",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "contextWindow": 128000,
+            "maxTokens": 128000,
+            "cost": {
+              "input": 0.336,
+              "output": 1.056,
+              "cacheRead": 0.0623952,
+              "cacheWrite": 0
+            },
+            "compat": {
+              "supportedReasoningEfforts": [
+                "low",
+                "high",
+                "max"
+              ]
+            }
+          },
+          {
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "contextWindow": 128000,
+            "maxTokens": 128000,
+            "cost": {
+              "input": 0.0315,
+              "output": 0.126,
+              "cacheRead": 0.01134,
+              "cacheWrite": 0
+            },
+            "compat": {
+              "supportedReasoningEfforts": [
+                "low",
+                "high",
+                "max"
+              ]
+            }
+          },
+          {
+            "id": "kimi-k3.1-pro",
+            "name": "Kimi K3.1 Pro",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "contextWindow": 128000,
+            "maxTokens": 128000,
+            "cost": {
+              "input": 0.46,
+              "output": 2.3,
+              "cacheRead": 0.23,
+              "cacheWrite": 0
+            },
+            "compat": {
+              "supportedReasoningEfforts": [
+                "low",
+                "high",
+                "max"
+              ]
+            }
+          },
+          {
+            "id": "qwen3-coder",
+            "name": "Qwen 3 Coder 480b",
+            "reasoning": false,
+            "input": [
+              "text"
+            ],
+            "contextWindow": 128000,
+            "maxTokens": 65536,
+            "cost": {
+              "input": 0.084,
+              "output": 0.28000001,
+              "cacheRead": 0.0279972,
+              "cacheWrite": 0
+            }
+          }
+        ]
+      }
+    },
+    "discovery": {
+      "droprouter": "refreshable"
+    }
+  }
+}
