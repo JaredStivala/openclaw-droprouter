@@ -6,6 +6,7 @@
     "models"
   ],
   "homepage": "https://droprouter.com",
+  "privacyPolicyUrl": "https://droprouter.com/privacy",
   "activation": {
     "onStartup": false
   },
