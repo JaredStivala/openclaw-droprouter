@@ -7,7 +7,7 @@ Use [DropRouter](https://droprouter.com) models in OpenClaw. DropRouter is a pre
 You need OpenClaw 2026.12.21 or later and a [DropRouter key](https://droprouter.com/#api-keys).
 
 ```sh
-openclaw plugins install git:github.com/JaredStivala/openclaw-droprouter@v1.0.1
+openclaw plugins install clawhub:@jaredstivala/openclaw-droprouter
 openclaw onboard --auth-choice droprouter-api-key
 ```
 
